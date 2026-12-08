@@ -36,3 +36,20 @@ num++;
 num--;
 
 console.log(num);
+
+// 3
+const Num = prompt("Введіть число: ");
+alert(Num ** 2);
+
+const Num1 = Number(prompt("Введіть перше число:"));
+const Num2 = Number(prompt("Введіть друге число:"));
+const result = (Num1 + Num2) / 2;
+alert(result);
+
+const minutes = prompt("Введіть кількість хвилин: ");
+const seconds = minutes * 60;
+alert(seconds + " секунд");
+
+const greeting = "Hello,";
+let username = prompt("Як вас звати?: ");
+alert(greeting + " " + username + "!");
