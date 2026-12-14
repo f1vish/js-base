@@ -11,6 +11,7 @@ const seconds = minutes * 60;
 alert(seconds + " секунд");
 
 const greeting = "Hello,";
+// сначало объявил переменную потом присвоил ей значение
 let userName;
 userName = prompt("Як вас звати?: ");
 alert(greeting + " " + userName + "!");
